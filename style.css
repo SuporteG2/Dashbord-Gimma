@@ -18,6 +18,7 @@
   --jun: #8e44ad;
   --jul: #e67e22; /* Nova cor para Julho */
   --set: #4a90d9; /* Nova cor para Setembro */
+  --out: #e84393; /* Nova cor para Outubro */
   --ago: #2ecc71; /* Nova cor para Agosto */
 }
 
@@ -251,6 +252,9 @@ header {
 .mcard.set {
   border-top-color: var(--set);
 } /* Novo */
+.mcard.out {
+  border-top-color: var(--out);
+} /* Novo */
 
 .mcard-title {
   font-size: 0.72rem;
@@ -285,6 +289,9 @@ header {
 } /* Novo */
 .mcard.set .mcard-title {
   color: var(--set);
+} /* Novo */
+.mcard.out .mcard-title {
+  color: var(--out);
 } /* Novo */
 
 .mstat {
@@ -497,6 +504,10 @@ header {
 .pill.set {
   background: rgba(74, 144, 217, 0.11);
   color: var(--set);
+} /* Novo */
+.pill.out {
+  background: rgba(232, 67, 147, 0.11);
+  color: var(--out);
 } /* Novo */
 
 /* ── FOOTER ──────────────────────────────── */
